@@ -1,4 +1,6 @@
-# Magic Playground ✨
+# Tiny Magic Fingers ✨
+
+*Where tiny fingers make magic.*
 
 A keyboard & mouse playground game for little kids. Mash keys, chase mice, pop balloons!
 
