@@ -4,6 +4,8 @@
 
 A keyboard & mouse playground game for little kids. Mash keys, chase mice, pop balloons!
 
+**▶ Play now: https://tiny-magic-fingers.netlify.app/**
+
 ## Features
 
 - **Magic keys** — press A–Z to see a big colorful letter with a picture and word (A → 🍎 Apple). Digits show counting stars. Any other key launches fireworks.
